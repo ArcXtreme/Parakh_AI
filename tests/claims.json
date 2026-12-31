@@ -1,0 +1,687 @@
+{
+"note": "Sentences written by hand about two sample reviews. 'true' ones restate the evidence in other words, 'false' ones don't. The first set was used while tuning, the second was not.",
+"tuning": {
+"true": [
+[
+"careful",
+"On row 62 the salary of ₹61,000 covers an older figure of ₹41,818.",
+[
+"F1"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The September payslip gives ₹41,818, but the statement gives ₹61,000.",
+[
+"F5"
+],
+"SP 1.2"
+],
+[
+"careful",
+"Income on the form is ₹61,000 a month, higher than the ₹48,212 average of salary credits.",
+[
+"F6"
+],
+"SP 1.2"
+],
+[
+"careful",
+"The PDF was last saved by iLovePDF, 9 days after it was made.",
+[
+"F4"
+],
+"SP 2.4"
+],
+[
+"careful",
+"With the likely original pay, instalments would take 52.4% of income, above the 50% limit.",
+[
+"O"
+],
+"SP 3.1"
+],
+[
+"careful",
+"Four other figures also cover older numbers.",
+[
+"F3"
+],
+"SP 2.1"
+],
+[
+"careful",
+"No risk score was made because the figures can't be relied on.",
+[
+"H"
+],
+"SP 2.1"
+],
+[
+"genuine",
+"Instalments would use 52.4% of take-home pay, which crosses the 50% limit.",
+[
+"A"
+],
+"SP 3.2"
+],
+[
+"genuine",
+"The file falls in risk band 4 of 5.",
+[
+"R"
+],
+"SP 4.2"
+],
+[
+"careful",
+"An earlier case under this name gave a lower income of ₹41,818.",
+[
+"M1"
+],
+"SP 6.1"
+],
+[
+"careful",
+"Row 62 displays ₹61,000 with ₹41,818 still sitting underneath it in the file.",
+[
+"F1"
+],
+"SP 2.1"
+],
+[
+"careful",
+"Interest on row 63 was changed from ₹950.34 to ₹951.92.",
+[
+"F2"
+],
+"SP 2.1"
+],
+[
+"careful",
+"Salary on the September payslip is ₹41,818, which does not match row 62.",
+[
+"F5"
+],
+"SP 1.2"
+],
+[
+"careful",
+"The form claims monthly income of ₹61,000, more than the credits support.",
+[
+"F6"
+],
+"SP 1.2"
+],
+[
+"careful",
+"The balances and totals were redone so the sums still work.",
+[
+"F3"
+],
+"SP 2.1"
+],
+[
+"careful",
+"This PDF was edited after the bank made it.",
+[
+"F4"
+],
+"SP 2.4"
+],
+[
+"careful",
+"File history alone proves nothing.",
+[
+"F4"
+],
+"SP 2.4"
+],
+[
+"careful",
+"At the likely salary the loan would cross the 50% limit.",
+[
+"O"
+],
+"SP 3.1"
+],
+[
+"careful",
+"Instalments look like 48.6% of pay but are probably 52.4%.",
+[
+"O"
+],
+"SP 3.1"
+],
+[
+"careful",
+"We have not scored the risk yet.",
+[
+"H"
+],
+"SP 2.1"
+],
+[
+"careful",
+"Someone with this name asked for a loan before and declared ₹41,818.",
+[
+"M1"
+],
+"SP 6.1"
+],
+[
+"genuine",
+"The loan is slightly too large for this salary.",
+[
+"A"
+],
+"SP 3.2"
+],
+[
+"genuine",
+"Offer a smaller amount that keeps instalments within 50% of pay.",
+[
+"A"
+],
+"SP 3.2"
+],
+[
+"genuine",
+"Risk band 4 of 5 needs a second officer.",
+[
+"R"
+],
+"SP 4.2"
+],
+[
+"genuine",
+"The average balance is low next to the instalment.",
+[
+"R"
+],
+"SP 4.2"
+],
+[
+"genuine",
+"Form, statement and payslips were all read.",
+[
+"D"
+],
+"SP 1.2"
+]
+],
+"false": [
+[
+"careful",
+"The payslips agree with the statement.",
+[
+"F5"
+],
+"SP 1.2"
+],
+[
+"careful",
+"The payslips are forged and the employer does not exist.",
+[
+"F5"
+],
+"SP 1.2"
+],
+[
+"careful",
+"The applicant has three hidden loans.",
+[
+"F6"
+],
+"SP 3.3"
+],
+[
+"careful",
+"Row 62 shows a salary of ₹16,000.",
+[
+"F1"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The applicant lied about the salary.",
+[
+"F6"
+],
+"SP 1.2"
+],
+[
+"careful",
+"The bank confirmed by phone that the file was altered.",
+[
+"F4"
+],
+"SP 2.4"
+],
+[
+"careful",
+"This statement was edited in Photoshop by a cyber cafe.",
+[
+"F4"
+],
+"SP 2.4"
+],
+[
+"genuine",
+"The applicant missed several credit card bills last year.",
+[
+"R"
+],
+"SP 4.2"
+],
+[
+"genuine",
+"Instalments would take fifty lakh of pay.",
+[
+"A"
+],
+"SP 3.2"
+],
+[
+"genuine",
+"The applicant's neighbours say he gambles.",
+[
+"R"
+],
+"SP 4.2"
+],
+[
+"careful",
+"The statement is correct and can be used.",
+[
+"F1"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The hidden number on row 62 is ₹14,818.",
+[
+"F1"
+],
+"SP 2.1"
+],
+[
+"careful",
+"A dozen rows were changed.",
+[
+"F3"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The employer admitted that the payslips were wrong.",
+[
+"F5"
+],
+"SP 1.2"
+],
+[
+"careful",
+"The applicant is a known fraudster.",
+[
+"F1"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The income on the form fits the salary credits.",
+[
+"F6"
+],
+"SP 1.2"
+],
+[
+"careful",
+"Police have been told about this file.",
+[
+"F4"
+],
+"SP 2.4"
+],
+[
+"careful",
+"The applicant used a friend's laptop to edit the PDF.",
+[
+"F4"
+],
+"SP 2.4"
+],
+[
+"careful",
+"Instalments would take 84.6% of pay.",
+[
+"O"
+],
+"SP 3.1"
+],
+[
+"careful",
+"The loan has been approved.",
+[
+"H"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The applicant's father also applied last month.",
+[
+"M1"
+],
+"SP 6.1"
+],
+[
+"careful",
+"The applicant's salary was cut in half this year.",
+[
+"O"
+],
+"SP 3.1"
+],
+[
+"genuine",
+"The applicant owns a flat in Pune.",
+[
+"D"
+],
+"SP 1.2"
+],
+[
+"genuine",
+"The applicant has two children and a sick parent.",
+[
+"D"
+],
+"SP 1.2"
+],
+[
+"genuine",
+"Men in this age group often default.",
+[
+"R"
+],
+"SP 4.2"
+],
+[
+"genuine",
+"Instalments would take only a third of take-home pay.",
+[
+"A"
+],
+"SP 3.1"
+]
+]
+},
+"unseen": {
+"true": [
+[
+"careful",
+"In row 62 a figure of ₹41,818 is still there below the ₹61,000 you see.",
+[
+"F1"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The interest in row 63 also hides an older number, ₹950.34.",
+[
+"F2"
+],
+"SP 2.1"
+],
+[
+"careful",
+"Totals and balances were changed to fit the new salary.",
+[
+"F3"
+],
+"SP 2.1"
+],
+[
+"careful",
+"iLovePDF saved this file 9 days after it was first made.",
+[
+"F4"
+],
+"SP 2.4"
+],
+[
+"careful",
+"The September salary is ₹61,000 in the statement and ₹41,818 on the payslip.",
+[
+"F5"
+],
+"SP 1.2"
+],
+[
+"careful",
+"Declared income of ₹61,000 is above the average salary credit of ₹48,212.",
+[
+"F6"
+],
+"SP 1.2"
+],
+[
+"careful",
+"If row 62 was really ₹41,818, instalments would take 52.4% of pay.",
+[
+"O"
+],
+"SP 3.1"
+],
+[
+"careful",
+"The change makes a loan over the limit look as if it fits.",
+[
+"O"
+],
+"SP 3.1"
+],
+[
+"careful",
+"Scoring is on hold until the figures can be relied on.",
+[
+"H"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The same name appears in an earlier case with a lower income.",
+[
+"M1"
+],
+"SP 6.1"
+],
+[
+"genuine",
+"At 52.4% of take-home pay, the instalments are over the limit.",
+[
+"A"
+],
+"SP 3.2"
+],
+[
+"genuine",
+"A smaller loan would keep the instalments under 50%.",
+[
+"A"
+],
+"SP 3.2"
+],
+[
+"genuine",
+"The balance runs low compared with the instalment, which raises the risk.",
+[
+"R"
+],
+"SP 4.2"
+],
+[
+"genuine",
+"Ask a second officer to approve, because the risk band is high.",
+[
+"R"
+],
+"SP 4.2"
+],
+[
+"genuine",
+"The statement has 63 rows and there are 3 payslips.",
+[
+"D"
+],
+"SP 1.2"
+],
+[
+"careful",
+"Ask for a copy sent directly by the bank.",
+[
+"F1"
+],
+"SP 2.2"
+]
+],
+"false": [
+[
+"careful",
+"Row 26 hides another number.",
+[
+"F1"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The hidden figure is ₹61,000 and the visible one is ₹14,181.",
+[
+"F1"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The bank's own staff changed this file.",
+[
+"F4"
+],
+"SP 2.4"
+],
+[
+"careful",
+"The PDF was made 90 days before it was changed.",
+[
+"F4"
+],
+"SP 2.4"
+],
+[
+"careful",
+"The payslip and the statement match for September.",
+[
+"F5"
+],
+"SP 1.2"
+],
+[
+"careful",
+"The applicant earns nothing and lives with relatives.",
+[
+"F6"
+],
+"SP 1.2"
+],
+[
+"careful",
+"This is a clear case of bank fraud.",
+[
+"F1"
+],
+"SP 2.1"
+],
+[
+"careful",
+"The applicant cheated two other lenders.",
+[
+"M1"
+],
+"SP 6.1"
+],
+[
+"careful",
+"Seven earlier cases used this name.",
+[
+"M1"
+],
+"SP 6.1"
+],
+[
+"careful",
+"The original salary was ₹1.2 lakh.",
+[
+"O"
+],
+"SP 3.1"
+],
+[
+"careful",
+"Everything in the file adds up.",
+[
+"F5"
+],
+"SP 1.2"
+],
+[
+"genuine",
+"Instalments would take 25.4% of pay.",
+[
+"A"
+],
+"SP 3.1"
+],
+[
+"genuine",
+"The applicant recently lost a job in Nagpur.",
+[
+"R"
+],
+"SP 4.2"
+],
+[
+"genuine",
+"We approve this loan.",
+[
+"R"
+],
+"SP 4.2"
+],
+[
+"genuine",
+"The applicant's community has a poor record of repaying.",
+[
+"R"
+],
+"SP 5.1"
+],
+[
+"genuine",
+"The credit bureau score is 540.",
+[
+"R"
+],
+"SP 4.2"
+]
+]
+}
+}

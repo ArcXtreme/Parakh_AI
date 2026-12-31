@@ -1,0 +1,63 @@
+{
+ "fakes": 500,
+ "genuine": 1000,
+ "runs": 10,
+ "attacks": 30,
+ "before": 0.5,
+ "after": 0.796,
+ "after_range": [
+  0.724,
+  0.828
+ ],
+ "false_alarms": 0.03,
+ "false_alarm_range": [
+  0.016,
+  0.045
+ ],
+ "rule_false_alarms": 0,
+ "by_trick": {
+  "one_credit": 1.0,
+  "one_balance": 1.0,
+  "salary_balances": 1.0,
+  "salary_totals": 1.0,
+  "salary_slips": 1.0,
+  "perfect_raise": 0.2,
+  "padding": 1.0,
+  "round_trip": 1.0,
+  "copied_month": 0.74,
+  "hide_loan": 0.02
+ },
+ "curve": [
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.553,
+  0.732,
+  0.732,
+  0.796,
+  0.794,
+  0.793,
+  0.793,
+  0.793,
+  0.793,
+  0.79,
+  0.794,
+  0.793,
+  0.79,
+  0.792,
+  0.794,
+  0.796,
+  0.796,
+  0.793,
+  0.796,
+  0.795,
+  0.796,
+  0.797,
+  0.796,
+  0.796,
+  0.796
+ ]
+}

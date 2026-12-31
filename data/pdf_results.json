@@ -1,0 +1,34 @@
+{
+ "genuine": {
+  "files": 160,
+  "rows": 11520,
+  "rows_right": 11520,
+  "flagged": 0
+ },
+ "edited": {
+  "cover": [
+   160,
+   160
+  ],
+  "font": [
+   160,
+   160
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "moved": [
+   160,
+   160
+  ],
+  "clean": [
+   0,
+   160
+  ]
+ },
+ "smart_all_checks": [
+  800,
+  800
+ ]
+}

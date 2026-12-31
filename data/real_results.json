@@ -1,0 +1,60 @@
+{
+ "transactions": 1056320,
+ "accounts": 4500,
+ "statements": 28000,
+ "rows": 1017949,
+ "sums": {
+  "genuine_flagged": 1,
+  "edits": 112000,
+  "caught": 112000,
+  "right_row": 112000
+ },
+ "pattern": {
+  "learned_from": 118696,
+  "learn_genuine": 15307,
+  "test_genuine": 8391,
+  "test_altered": 56765,
+  "caught": 0.8855,
+  "false_alarms": 0.0321,
+  "auc": 0.9795,
+  "by_trick": {
+   "income_no_interest": 0.97,
+   "one_fixed": 0.747,
+   "raise_income": 0.741,
+   "padding": 0.998,
+   "round_trip": 1.0,
+   "copied_month": 0.916,
+   "hide_payment": 0.808
+  }
+ },
+ "risk": {
+  "loans": 682,
+  "bad": 76,
+  "auc": 0.849,
+  "auc_sd": 0.042,
+  "bad_by_band": [
+   [
+    3,
+    137
+   ],
+   [
+    3,
+    137
+   ],
+   [
+    7,
+    136
+   ],
+   [
+    10,
+    136
+   ],
+   [
+    53,
+    136
+   ]
+  ],
+  "kept_out": 92,
+  "kept_out_auc": 0.845
+ }
+}

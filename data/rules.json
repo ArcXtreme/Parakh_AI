@@ -1,0 +1,242 @@
+{
+"note": "RBI entries are short plain-language notes written for this prototype, not the official text. Read the original before relying on one. The lending policy is a sample invented for the demo.",
+"sources": {
+"RBI": {
+"title": "RBI guidance on responsible AI in the financial sector, 10 December 2026",
+"url": "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13782",
+"status": "Voluntary guidance"
+},
+"SP": {
+"title": "Sample lending policy",
+"url": "",
+"status": "Invented for this demo"
+},
+"FRM": {
+"title": "RBI Commercial Banks Fraud Risk Management Directions, 31 July 2026",
+"url": "https://www.rbi.org.in/SCRIPts/BS_ViewMasDirections.aspx?id=13641",
+"status": "Binding on commercial banks"
+}
+},
+"rules": [
+{
+"id": "RBI 4",
+"topic": "Voluntary status",
+"text": "Lenders may use this guidance to strengthen how they govern AI. It is voluntary and does not prescribe one method."
+},
+{
+"id": "RBI 7",
+"topic": "Existing law still applies",
+"text": "The guidance sits on top of existing financial law. Lenders stay responsible for following every rule that already applies to them."
+},
+{
+"id": "RBI 9",
+"topic": "What counts as AI",
+"text": "The guidance reaches every kind of AI, from older statistical scoring models to generative systems, retrieval and agents."
+},
+{
+"id": "RBI 38",
+"topic": "Risk tier",
+"text": "Having a person in the loop does not by itself make a high-impact AI use low risk. All the factors count together when setting the risk tier."
+},
+{
+"id": "RBI 40",
+"topic": "How much human involvement",
+"text": "A lender should decide how closely people supervise an AI system, from checking every output to letting it act alone inside set limits."
+},
+{
+"id": "RBI 42",
+"topic": "When people should step in",
+"text": "The level of human intervention should reflect what an error would cost, whether the outcome can be undone and which customers it touches."
+},
+{
+"id": "RBI 43",
+"topic": "Reviewers need evidence and authority",
+"text": "People who review AI output should have enough information, authority and ability to question it and step in."
+},
+{
+"id": "RBI 131",
+"topic": "Made-up or inconsistent output",
+"text": "Generative AI can invent facts or contradict itself. Reliance on it should match how much is at stake."
+},
+{
+"id": "RBI 133",
+"topic": "Making AI answers reliable",
+"text": "Trusted sources, retrieval, limits on responses, automated checks and human review can all make generative AI output more dependable."
+},
+{
+"id": "RBI 134",
+"topic": "Testing for manipulation",
+"text": "Generative AI should be tested under changed prompts, settings and context, including attempts to mislead or manipulate it."
+},
+{
+"id": "RBI 135",
+"topic": "Labelling AI content",
+"text": "AI-written content that goes to customers should be accurate, should not mislead and should say that AI was used."
+},
+{
+"id": "RBI 137",
+"topic": "Extra care for agents",
+"text": "Agents can act with little supervision, so they deserve extra care, especially where money or consumers are affected and actions are hard to undo."
+},
+{
+"id": "RBI 139",
+"topic": "Limits on what an agent can reach",
+"text": "An agent's permitted actions, data, systems and tools should be written down and kept to what its approved job needs."
+},
+{
+"id": "RBI 140",
+"topic": "Actions that need approval",
+"text": "There should be a clear line between what an agent may do alone and what needs a person's approval. Weightier actions need more human control."
+},
+{
+"id": "RBI 141",
+"topic": "Errors that build up",
+"text": "When an agent relies on other tools, databases or AI systems, small errors can add up. That risk should be considered."
+},
+{
+"id": "RBI 142",
+"topic": "Action trail and stop control",
+"text": "An agent's important actions should be traceable afterwards, and people should be able to stop or shut it down without relying on the agent itself."
+},
+{
+"id": "RBI 143",
+"topic": "Quality of outside sources",
+"text": "Where AI draws on outside documents or tools, their reliability, relevance and freshness should be considered."
+},
+{
+"id": "RBI 150",
+"topic": "Explaining a decision",
+"text": "When AI plays a material part in a decision about a customer, the main reasons should be explained in words the customer can understand."
+},
+{
+"id": "RBI 151",
+"topic": "Reaching a person",
+"text": "Customers should be able to reach a human when the AI cannot help them or when they ask for one."
+},
+{
+"id": "RBI 152",
+"topic": "Power to override",
+"text": "Staff who handle escalations should be able to review, correct or overturn an outcome that AI helped produce."
+},
+{
+"id": "RBI 166",
+"topic": "Monitoring and records",
+"text": "AI systems should be monitored and validated over time, with records good enough for a later investigation."
+},
+{
+"id": "RBI Annex 5",
+"topic": "Loans: AI recommends, people decide",
+"text": "In the guidance's personal loan example, the AI may analyse data and recommend, but it may not approve or reject a loan on its own. Credit officers can override it."
+},
+{
+"id": "RBI Annex 6",
+"topic": "Loans: testing before launch",
+"text": "In the same loan example, the system is tested before launch for performance, fairness, explainability and security, including adversarial tests that try to fool it."
+},
+{
+"id": "FRM 6(1)",
+"topic": "Notice before calling it fraud",
+"text": "Before a bank treats a case as fraud, it must send the people involved a detailed show cause notice that sets out the transactions and events it relies on."
+},
+{
+"id": "FRM 6(2)",
+"topic": "Time to reply to a notice",
+"text": "The people who get a show cause notice must have at least 21 days to reply."
+},
+{
+"id": "FRM 6(4)",
+"topic": "Reasoned order",
+"text": "The bank must give its decision in a written order that states the facts it relied on, the reply it received and its reasons for calling the case fraud or not."
+},
+{
+"id": "FRM 44",
+"topic": "Telling the police",
+"text": "Once a case is classified as fraud, the bank must report it to the police or the agency named for its size without delay."
+},
+{
+"id": "FRM 49",
+"topic": "Telling RBI",
+"text": "A bank must report each fraud case to RBI straight away, and no later than 14 days after classifying it as fraud."
+},
+{
+"id": "SP 1.1",
+"topic": "Documents needed",
+"text": "Every personal loan file needs a signed form, six months of bank statements and the last three payslips."
+},
+{
+"id": "SP 1.2",
+"topic": "Documents must agree",
+"text": "Salary credits, payslips and the income on the form must agree. Any difference must be explained in writing before the file moves on."
+},
+{
+"id": "SP 1.3",
+"topic": "Missing papers or unfinished checks",
+"text": "If a required paper is missing, or a check could not run, ask for it or run it again first. Never suggest approval on an incomplete file."
+},
+{
+"id": "SP 2.1",
+"topic": "Statement that does not add up",
+"text": "If a bank statement does not add up, or shows signs of editing, stop the assessment and refer the file to the fraud desk. Do not decline on the software's word alone."
+},
+{
+"id": "SP 2.2",
+"topic": "Confirm with the bank",
+"text": "Where a statement is in doubt, ask for a copy sent directly by the applicant's bank, with the applicant's consent, before any decision."
+},
+{
+"id": "SP 2.3",
+"topic": "Unusual pattern",
+"text": "Where every sum agrees but the pattern of payments is unusual, ask the applicant to explain the payments in question and note the answer."
+},
+{
+"id": "SP 2.4",
+"topic": "History of the PDF file",
+"text": "A PDF that was changed after it was made needs a question to the applicant. File history alone proves nothing, because people also use such programs to merge, shrink or unlock files."
+},
+{
+"id": "SP 3.1",
+"topic": "Instalment limit",
+"text": "All loan instalments together, including the new one, must stay within 50% of average monthly take-home pay."
+},
+{
+"id": "SP 3.2",
+"topic": "Smaller loan",
+"text": "If instalments would cross the 50% limit, offer the largest amount that stays within it instead of declining outright."
+},
+{
+"id": "SP 3.3",
+"topic": "Undeclared loans",
+"text": "A loan that appears in the statement but not on the form counts towards the instalment limit, and the applicant must be asked about it."
+},
+{
+"id": "SP 4.1",
+"topic": "Time in the job",
+"text": "Applicants with less than one year in their current job need a guarantor or a second officer's approval."
+},
+{
+"id": "SP 4.2",
+"topic": "Higher risk scores",
+"text": "Files in the top two risk bands need a second officer's approval. The risk score alone is never a reason to decline."
+},
+{
+"id": "SP 4.3",
+"topic": "Bounced payments",
+"text": "One bounced loan payment in six months needs an explanation. Two or more need a second officer's approval."
+},
+{
+"id": "SP 5.1",
+"topic": "Facts that must not be used",
+"text": "Sex, age, religion, caste, community and home town must not be used to score or decide a loan."
+},
+{
+"id": "SP 5.2",
+"topic": "Telling the applicant",
+"text": "If a loan is declined or reduced, tell the applicant the main reasons in plain language and how to reach an officer."
+},
+{
+"id": "SP 6.1",
+"topic": "Links to earlier cases",
+"text": "A link to an earlier case is a lead for the officer to follow up. It never decides a new file by itself, and a shared employer is not a mark against an applicant."
+}
+]
+}
